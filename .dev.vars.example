@@ -1,0 +1,6 @@
+# Solo per i test in locale con `npm run dev`.
+# Copia questo file in .dev.vars (NON caricarlo su GitHub).
+DISCORD_WEBHOOK_URL=https://discord.com/api/webhooks/XXXXXXXX/YYYYYYYY
+PAYPAL_CLIENT_ID=il_tuo_client_id
+PAYPAL_CLIENT_SECRET=il_tuo_client_secret
+PAYPAL_WEBHOOK_ID=il_tuo_webhook_id

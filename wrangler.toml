@@ -1,0 +1,19 @@
+name = "paypal-discord-webhook"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Variabili NON segrete (i secret si impostano con `wrangler secret put`, vedi README)
+[vars]
+PAYPAL_MODE = "sandbox"
+SKIP_SIGNATURE_VERIFICATION = "false"
+
+# Log consultabili dalla dashboard Cloudflare
+[observability]
+enabled = true
+
+# FACOLTATIVO: KV per bloccare le notifiche doppie.
+# 1) npx wrangler kv namespace create EVENTI_GESTITI
+# 2) togli i "#" qui sotto e incolla l'id che ti restituisce il comando
+# [[kv_namespaces]]
+# binding = "EVENTI_GESTITI"
+# id = "INCOLLA_QUI_L_ID"
