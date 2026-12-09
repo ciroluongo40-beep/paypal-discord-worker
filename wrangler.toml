@@ -5,7 +5,7 @@ compatibility_date = "2026-12-01"
 # Variabili NON segrete (i secret si impostano con `wrangler secret put`, vedi README)
 [vars]
 PAYPAL_MODE = "sandbox"
-SKIP_SIGNATURE_VERIFICATION = "true"
+SKIP_SIGNATURE_VERIFICATION = "false"
 
 # Log consultabili dalla dashboard Cloudflare
 [observability]
